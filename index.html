@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<meta charset="windows-1252">
+			<meta name="viewport" content="width=device-width", initial-scale="1">
+			<link rel="stylesheet" href="data/style.css" type="text/css">
+
+			<style type="text/css">
+				body { font-family: 'times new roman', times, serif, arial, helvetica, sans-serif; background-color: #ffffff; color: #ffffff; margin: 0px; padding: 0px; font-size: 14px; }
+				.contenedor { margin-left: 50px; margin-top: 40px; width: 750px; }
+				.cabecera4 { font-weight: bold; font-style: normal; border: 3px solid #000000; text-align: center; padding:10px; }
+					.titulo1 { font-size: 22px; color:#000000; }
+					.titulo2 { font-size:16px; color:#000000; }
+					.cuerpo { width: 100%; }
+					.datos { background-color: #000000; border: 3px solid #FF0000; padding: 10px; }
+					.resultado { background-color: #000000; border: 3px solid #FF0000; padding: 10px; }
+					.mandos {text-align: center; padding: 5px; border: 1px solid #ffff00; }
+					.caja { width: 140px; float: right; }
+					.divform { padding: 5px 0px; }
+					.divform label { text-align: right; padding-right:5px; float: left; }
+					.divres{ padding: 5px 0px; }
+					.divres label { text-align: right;padding-right:5px; float: left; }
+					.ancho { width:540px; }
+					.ancho1 { width:60%; }
+					.anchores { width:540px; }
+					.anchores1 { width:60%; }
+			</style>	
+				<script language="JavaScript" src="imc.js" type="text/javascript"></script>
+		</head>
+<body onload="borrar();">
+<form name="bmi" id="formulario" action="http://www.semergencantabria.org/calc/abcalc3.htm" onsubmit="return false;">
+	<div class="contenedor pegar bordebajo" id="contenedor">
+		<script language="JavaScript" type="text/javascript">
+			<!--
+			cabecera();
+			titulo('&Iacute;ndice de masa corporal','y valoraci&oacute;n del estado nutricional');
+			// -->
+		</script>
+		<div class="cabecera3">
+			<div class="cabecera4">
+				<span class="titulo1"> CALCULADORA DE INDICE DE MASA CORPORAL</span></div></div>
+		
+		<div class="cuerpo pegar" id="cuerpo">
+			<div id="caja" class="caja">
+				<div id="mandos" style="position: relative;">
+					<br></br>
+					<button onclick="calcular(); return false;" class="boton"><span class="etiqueta">Calcular la masa corporal</span></button><br>
+					<br></br>
+					<br></br>
+					<br></br>
+					<button onclick="borrar(); return false;" class="boton"><span class="etiqueta">Borrar la información</span></button><br>
+				</div>
+			</div>
+			<div class="datos pegar">
+				<div class="divform ancho"><label for="cms" class="ancho1"><b>Altura:</b></label> <input type="text" id="cms" name="cms" size="5" class="newr fifty">
+				<select name="uni1" size="1" class="newr">
+					<option selected="selected" value="cms">centímetros</option>
+				</select></div>
+				<div class="divform ancho"><label for="kilos" class="ancho1"><b>Peso:</b></label> <input type="text" id="kilos" name="kilos" size="5" class="newr fifty">
+				<select name="uni2" size="1" class="newr">
+					<option selected="selected" value="kil">kilos</option>
+				</select></div>
+				<div class="divform ancho"><label for="sex" class="ancho1"><b>Sexo:</b></label>
+				<select id="sex" name="sex" size="1" class="newr">
+					<option selected="selected" value="nada">&nbsp;</option>
+					<option value="hombre">sexo masculino</option>
+					<option value="mujer">Sexo femenino</option>
+				</select></div>
+			</div>
+			<div class="resultado pegar">
+				<div class="divres anchores"><label for="resultado1" class="anchores1"><b>Peso ideal:</b></label> <input type="text" name="resultado1" size="5" class="newr fifty" readonly="readonly"> <b>kg</b></div>
+				<div class="divres anchores"><label for="resultado2" class="anchores1"><b>Porcentaje del peso al peso ideal:</b></label> <input type="text" name="resultado2" size="5" class="newr fifty" readonly="readonly"> <b>%</b></div>
+				<div class="divres anchores"><label for="resultado" class="anchores1"><b>Índice de Masa Corporal (BMI):</b></label> <input type="text" name="resultado" size="5" class="newr fifty" readonly="readonly"></div>
+				<div class="divres anchores"><label for="valor" class="anchores1"><b>Estado nutricional:</b></label> <input type="text" name="valor" size="15" class="newr cientoveinte" readonly="readonly"></div>
+			</div>
+		</div>
+	</div>
+</form>
+</div></body></html>
